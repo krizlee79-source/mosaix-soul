@@ -83,7 +83,7 @@ same tasks, oracle-scored. Publish both columns.
 - Length is a cost: ~2,400 lines of SOUL is a deliberate trade for
   auditability. The wrapper in AGENTS.md is the lightweight entry point.
 
-## Part of MOSAIX
+## Part of mosaic⁹
 
 Hub: [mosaix](https://github.com/krizlee79-source/mosaix) ·
 Scanner: [hook-surface-intelligence](https://github.com/krizlee79-source/hook-surface-intelligence)
