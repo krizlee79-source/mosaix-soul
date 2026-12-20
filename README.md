@@ -1,4 +1,4 @@
-# mosaix-soul
+# mosaic⁹ SOUL
 
 **A judgment architecture for personal AI agents: SOUL.md + a permanent
 wrapper/harness, versioned, adversarially tested, and honestly labeled.**
@@ -13,6 +13,9 @@ By Christian Rubin (Abraxas), built and hardened over ten weeks of daily
 production use (Oct–Dec 2026) across research, coding competitions, audits,
 and personal operations. Public edition: personal details scrubbed, policy
 content unchanged.
+Note: the public edition below is v5.4 hardened (2026-12-12); the live
+deployment runs v5.5 (2026-12-17). The public scrubbed edition lags the
+live version — that gap is stated, not hidden.
 
 ## Adopt it in 5 minutes
 
